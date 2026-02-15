@@ -1,0 +1,1 @@
+This project presents a computational and theoretical study of statistical estimation methods. It includes simulation-based comparison of estimators, Bayesian posterior inference under conjugate priors, maximum likelihood estimation (MLE), Fisher information analysis, Wald hypothesis testing, and Monte Carlo validation of asymptotic approximations.
